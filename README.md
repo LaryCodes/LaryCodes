@@ -13,7 +13,7 @@ I build production-grade software, from multi-agent AI systems and computer visi
 - 🥇 **1st Position** — University Exhibition, Fall 2024 *(InterviewXpert)*
 - 🥇 **1st Position** — University Exhibition, Spring 2025 *(Intruviate)*
 - 🏅 **Top 10 Finalist** — NIC Karachi Competition *(DaantShaant)*
-- 🎯 **Selected** — University Exhibition, Fall 2026 *(Credora)*
+- 🎯 **2nd Position** — University Exhibition, Fall 2026 *(Credora)*
 
 ---
 
