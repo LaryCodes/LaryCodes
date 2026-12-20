@@ -12,9 +12,9 @@ I build production-grade software, from multi-agent AI systems and computer visi
 
 - 🥇 **1st Position** — University Exhibition, Fall 2024 *(InterviewXpert)*
 - 🥇 **1st Position** — University Exhibition, Spring 2025 *(Intruviate)*
-- 🏅 **National Finalist** — Alibaba AI Hackathon *(DaantShaant)*
+- 🏅 **National Finalist** — Alibaba AI Hackathon 2026 *(DaantShaant)*
 - 🎯 **2nd Position** — SPICE Exhibition, Fall 2026 *(Credora)*
-- 🎯 **Top 10 Finalist** — NIC Karachi Competition *(DaantShaant)*
+- 🎯 **Top 10 Finalist** — NIC Karachi Competition 2024 *(DaantShaant)*
 
 ---
 
